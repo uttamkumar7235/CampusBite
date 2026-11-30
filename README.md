@@ -4,6 +4,16 @@ CampusBite is a modern college canteen food ordering platform that simplifies th
 
 Built with a responsive glassmorphism interface, CampusBite aims to make campus food ordering faster, easier, and more convenient.
 
+## 📸 Screenshots
+
+### Homepage
+
+![CampusBite homepage](screenshots/homepage.png)
+
+### Canteen Menu
+
+![CampusBite canteen menu](screenshots/canteen-menu.png)
+
 ## ✨ Features
 
 ### 🎓 Student Panel
@@ -43,6 +53,9 @@ The structure may vary slightly depending on the current implementation.
 ```text
 CampusBite/
 ├── public/
+├── screenshots/
+│   ├── homepage.png
+│   └── canteen-menu.png
 ├── src/
 │   ├── assets/
 │   │   └── images/
